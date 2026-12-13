@@ -8,7 +8,7 @@ I build Power BI dashboards, SQL-driven KPI reports and rule-based Excel reporti
 
 | Project | What it shows | Tools |
 |---|---|---|
-| [Zambia copper sector report](https://github.com/MLEmmanuel18/zambia-copper-powerbi) | Five-page report on Zambia's copper output, prices, exports and the 3 million tonne target. About 95% of the rise in copper value from January to September 2026 came from price, not tonnes. Every figure traced to a source. | Power BI, Power Query, DAX |
+| [Zambia copper sector report](https://github.com/MLEmmanuel18/zambia-copper-powerbi) | Five-page report on Zambia's copper output, prices, exports and the 3 million tonne target. About 95% of the rise in copper value from January to September 2026 came from price, not tonnes. Every figure traced to a source. | Power BI, Power Query, DAX, Claude Code |
 | [Financing a 200 MW solar plant](https://github.com/MLEmmanuel18/solar-capital-structure-zambia) | Dissertation: how the debt and equity mix changes a solar project's value and risk, using NASA irradiance data from 1984 to 2025, a Beta distribution fit and 5,000 Monte Carlo simulations. | Excel, R |
 
 ## Tools
